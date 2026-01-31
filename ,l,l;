@@ -1,0 +1,7 @@
+Make an ecommerce applications:
+- Admin can upload product
+- user can login/signup
+- user can buy products
+- user can add to cart/remove cart
+- user can add to wishlist/remove wishlist
+- add payment getway Stripe
